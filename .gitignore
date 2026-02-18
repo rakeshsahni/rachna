@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+.rachna-env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rachna runtime
+*.mp4
+*.wav
+*.mp3
+*.srt
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Models (large files, don't commit)
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.pth
+*.gguf
+
+# Config (user-specific)
+config.json
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Dev files
+query.txt
+.python-version
